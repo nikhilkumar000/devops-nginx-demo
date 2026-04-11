@@ -1,5 +1,7 @@
 #!bin/bash
 
+# This script is used to install nginx on ubuntu machine
+
 sudo apt-get update -y
 
 sudo apt install nginx -y
